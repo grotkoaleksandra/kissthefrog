@@ -1,26 +1,49 @@
 {
   "host": "Kiss the Frog",
   "voice": "we",
-  "languages": ["pl"],
-  "title": { "pl": "Śledzik w Kiss the Frog", "en": "Śledzik at Kiss the Frog" },
-  "scriptName": { "pl": "Kiss the Frog", "en": "Kiss the Frog" },
-  "heavyTitle": { "pl": "ŚLEDZIK", "en": "ŚLEDZIK" },
+  "languages": [
+    "pl"
+  ],
+  "title": {
+    "pl": "Śledzik w Kiss the Frog",
+    "en": "Śledzik at Kiss the Frog"
+  },
+  "scriptName": {
+    "pl": "Kiss the Frog",
+    "en": "Kiss the Frog"
+  },
+  "heavyTitle": {
+    "pl": "ŚLEDZIK",
+    "en": "ŚLEDZIK"
+  },
   "date": "2026-12-10",
   "time": "14:00",
   "timeEnd": "20:30",
   "tz": "+01:00",
   "durationHours": 6.5,
-  "place": "Kiss the Frog",
-  "address": { "pl": "ul. Wilcza ?, Warszawa", "en": "ul. Wilcza ?, Warsaw" },
-  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kiss+the+Frog+Wilcza+Warszawa",
+  "place": "Kiss the Frog Showroom",
+  "address": {
+    "pl": "ul. Wilcza 11, 00-538 Warszawa",
+    "en": "Wilcza 11, 00-538 Warsaw"
+  },
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kiss+the+Frog,+Wilcza+11,+00-538+Warszawa",
   "note": {
     "pl": "W przedświątecznym pośpiechu zapraszamy na chwilę wytchnienia z KTF. Wyściskajmy się, wznieśmy toast za mijający rok, odkryjemy nasze świąteczno-sylwestrowe nowości. Będą bąbelki, niespodzianki i odrobina magii.",
     "en": "W przedświątecznym pośpiechu zapraszamy na chwilę wytchnienia z KTF. Wyściskajmy się, wznieśmy toast za mijający rok, odkryjemy nasze świąteczno-sylwestrowe nowości. Będą bąbelki, niespodzianki i odrobina magii."
   },
-  "sign": { "pl": "Kiss Kiss", "en": "Kiss Kiss" },
+  "sign": {
+    "pl": "Kiss Kiss",
+    "en": "Kiss Kiss"
+  },
   "letter": {
     "pl": "W przedświątecznym pośpiechu zapraszamy Was na chwilę wytchnienia z KTF.\n\nChcemy podziękować Wam za ten rok, wyściskać się, poplotkować, wznieść toast, a przy okazji pokazać Wam nasze świąteczno-sylwestrowe nowości.\n\nJak to u nas bywa, śledzik przybierze nieco nieoczywistą formę. Będą bąbelki, niespodzianki i odrobina przedświątecznej magii.\n\nWpadnijcie na chwilę albo zostańcie na dłużej!\n\nDo zobaczenia 10 grudnia, od 14.00 do 20.30 na Wilczej!"
   },
-  "letterSign": { "pl": "Kiss Kiss,\nKiss the Frog" },
-  "card": { "number": "XII", "titleHeavy": "ŚLEDZIK", "titleScript": "Kiss the Frog" }
+  "letterSign": {
+    "pl": "Kiss Kiss,\nKiss the Frog"
+  },
+  "card": {
+    "number": "XII",
+    "titleHeavy": "ŚLEDZIK",
+    "titleScript": "Kiss the Frog"
+  }
 }

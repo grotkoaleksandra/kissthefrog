@@ -5,7 +5,7 @@
 set -e
 cd "$(dirname "$0")/.."
 CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-BASE="${BASE:-http://localhost:8871/}"
+BASE="${BASE:-http://localhost:8870/}"
 shot() { # name width height query
   "$CHROME" --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=1 \
     --virtual-time-budget=6000 --window-size="$2,$3" --screenshot="img/$1.png" "$BASE?$4" >/dev/null 2>&1
