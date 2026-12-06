@@ -4,8 +4,8 @@
 //  filled in → LIVE MODE (answers saved to Supabase, list on admin.html)
 // ─────────────────────────────────────────────────────────────
 window.INVITE = {
-  supabaseUrl: "",       // ← new project's URL (Project Settings → API)
-  supabaseAnonKey: "",   // ← its anon public key
+  supabaseUrl: "https://vfflffhhchbpndjrbswv.supabase.co",
+  supabaseAnonKey: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZmZmxmZmhoY2hicG5kanJic3d2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY1MDQxOTEsImV4cCI6MjExMjA4MDE5MX0.a2gw0qs0P9_O1WNXAw0EUYPwxCxlqXXUSZAKA8bVm94", // public anon key (safe in the browser)
   eventSlug: "ktf-sledzik-2026",
   languages: ["pl"],     // add "en" once there's English text in event.json
 
