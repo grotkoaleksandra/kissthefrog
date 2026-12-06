@@ -10,7 +10,7 @@ window.INVITE = {
   languages: ["pl"],     // add "en" once there's English text in event.json
 
   // ── look ──
-  seal: { initials: "KTF", wax: "#6e1018" },
+  seal: { initials: "KTF", wax: "#b81f24" },
   card: {
     number: "XII",
     titleHeavy: "ŚLEDZIK",

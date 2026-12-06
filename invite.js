@@ -53,9 +53,6 @@
     document.documentElement.lang = lang;
     $("#lang").hidden = LANGS.length < 2;
     $("#lang").innerHTML = lang === "pl" ? "<b>PL</b> <i>/ EN</i>" : "<i>PL /</i> <b>EN</b>";
-    $("#c-num").textContent = C.card.number;
-    $("#c-heavy").textContent = C.card.titleHeavy;
-    $("#c-script").textContent = C.card.titleScript;
     const [y, m, d] = C.content.date.split("-");
     $("#b-date").textContent = `${d}.${m}.${y}`;
     $("#b-time").textContent = C.content.time;
@@ -215,10 +212,10 @@
     if (capture) document.body.classList.add("capture", "capture-" + capture);
     if (capture === "og") {
       document.body.insertAdjacentHTML("beforeend", `
-        <div class="og-furn top"><span>Kiss the Frog</span><span>10.12.2026</span></div>
-        <div class="og-text"><span class="script">zaproszenie na</span><span class="heavy">ŚLEDZIK</span>
-          <p>( 10 grudnia · 14.00–20.30 · Wilcza )</p></div>
-        <div class="og-furn bottom"><span>zaproszenie</span><span>no. XII</span></div>`);
+        <div class="og-furn top"><span class="logo">Kiss the Frog</span><span>10.12.2026</span></div>
+        <div class="og-text"><span class="logo og-logo">Kiss the Frog</span><span class="heavy">ŚLEDZIK</span>
+          <p>( 10 grudnia · 14.00–20.30 · Wilcza 11 )</p></div>
+        <div class="og-furn bottom"><span>zaproszenie</span><span>KTF</span></div>`);
     }
     if (capture === "front" || capture === "back" || params.get("open") === "1") showOpened();
     if (capture === "back") card.classList.add("flipped");

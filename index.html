@@ -12,18 +12,18 @@
   <meta property="og:image" content="https://kissthefrog.cotoaleksandra.com/img/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Kremowa koperta z woskową pieczęcią: zaproszenie na śledzik">
+  <meta property="og:image:alt" content="Koperta z czerwoną woskową pieczęcią: zaproszenie na śledzik w Kiss the Frog">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#e9e8e4">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,800;1,400&family=Monsieur+La+Doulaise&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="invite.css?v=20261206c">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,800;1,400;1,500&family=Outfit:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="invite.css?v=20261206o">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.8em' x='10' font-size='80'>✳</text></svg>">
 </head>
 <body>
   <header class="furn furn--top">
-    <span>Kiss the Frog</span>
+    <span class="logo">Kiss the Frog</span>
     <button class="lang" id="lang" aria-label="Language"></button>
     <span>10.12.2026</span>
   </header>
@@ -67,25 +67,16 @@
 
         <div class="card" id="card" role="button" tabindex="-1" aria-label="card">
           <div class="card-inner">
-            <div class="face front">
-              <div class="face-frame">
-                <div class="c-top"><span>no. 12</span><b id="c-num"></b><span>2026</span></div>
-                <div class="c-window">
-                  <canvas id="art"></canvas>
-                </div>
-                <div class="c-title">
-                  <span class="heavy" id="c-heavy"></span>
-                  <span class="script" id="c-script"></span>
-                </div>
-              </div>
+            <div class="face front art-face">
+              <canvas id="art"></canvas>
             </div>
             <div class="face back">
               <div class="face-frame back-frame">
-                <div class="c-top"><span id="b-date"></span><b>XII</b><span id="b-time"></span></div>
-                <h1 class="b-title"><span class="script" id="b-script"></span><span class="heavy" id="b-heavy"></span></h1>
+                <div class="c-top"><span id="b-date"></span><span id="b-time"></span></div>
+                <h1 class="b-title"><span class="logo" id="b-script"></span><span class="heavy" id="b-heavy"></span></h1>
                 <ul class="ruled" id="b-list"></ul>
                 <p class="b-note" id="b-note"></p>
-                <p class="b-sign script" id="b-sign"></p>
+                <p class="b-sign"><span class="sign-line" id="b-sign"></span><span class="logo">Kiss the Frog</span></p>
               </div>
             </div>
           </div>
@@ -128,8 +119,8 @@
                 <circle cx="60" cy="61" r="38" fill="url(#press)"/>
                 <circle cx="60" cy="61" r="38" fill="none" stroke="rgba(0,0,0,.35)" stroke-width="2"/>
                 <circle cx="60" cy="61" r="39.5" fill="none" stroke="rgba(255,190,190,.18)" stroke-width="1"/>
-                <text id="seal-txt" x="60" y="73" text-anchor="middle" font-family="Monsieur La Doulaise, cursive" font-size="40" fill="rgba(0,0,0,.42)"></text>
-                <text id="seal-txt2" x="59" y="72" text-anchor="middle" font-family="Monsieur La Doulaise, cursive" font-size="40" fill="rgba(255,170,170,.22)"></text>
+                <text id="seal-txt" x="60" y="73" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="30" fill="rgba(0,0,0,.42)"></text>
+                <text id="seal-txt2" x="59" y="72" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="30" fill="rgba(255,170,170,.22)"></text>
               </g>
             </defs>
             <use href="#seal-art"/>
@@ -142,7 +133,7 @@
 
     <section class="letter" id="letter" hidden>
       <div id="letter-text"></div>
-      <p class="letter-sign script" id="letter-sign"></p>
+      <p class="letter-sign b-sign"><span class="sign-line" id="letter-sign"></span><span class="logo">Kiss the Frog</span></p>
     </section>
 
     <section class="rsvp" id="rsvp" hidden>
@@ -167,9 +158,9 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
-  <script src="config.js?v=20261206c"></script>
-  <script src="data.js?v=20261206c"></script>
-  <script src="crossstitch.js?v=20261206c"></script>
-  <script src="invite.js?v=20261206c"></script>
+  <script src="config.js?v=20261206o"></script>
+  <script src="data.js?v=20261206o"></script>
+  <script src="crossstitch.js?v=20261206o"></script>
+  <script src="invite.js?v=20261206o"></script>
 </body>
 </html>

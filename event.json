@@ -9,8 +9,8 @@
     "en": "Śledzik at Kiss the Frog"
   },
   "scriptName": {
-    "pl": "Kiss the Frog",
-    "en": "Kiss the Frog"
+    "pl": "KTF",
+    "en": "KTF"
   },
   "heavyTitle": {
     "pl": "ŚLEDZIK",
@@ -28,8 +28,8 @@
   },
   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kiss+the+Frog,+Wilcza+11,+00-538+Warszawa",
   "note": {
-    "pl": "W przedświątecznym pośpiechu zapraszamy na chwilę wytchnienia z KTF. Wyściskajmy się, wznieśmy toast za mijający rok, odkryjemy nasze świąteczno-sylwestrowe nowości. Będą bąbelki, niespodzianki i odrobina magii.",
-    "en": "W przedświątecznym pośpiechu zapraszamy na chwilę wytchnienia z KTF. Wyściskajmy się, wznieśmy toast za mijający rok, odkryjemy nasze świąteczno-sylwestrowe nowości. Będą bąbelki, niespodzianki i odrobina magii."
+    "pl": "Wyściskajmy się, wznieśmy toast za mijający rok i zobaczcie nasze świąteczno-sylwestrowe nowości. Będą bąbelki, niespodzianki i odrobina magii.",
+    "en": "Wyściskajmy się, wznieśmy toast za mijający rok i zobaczcie nasze świąteczno-sylwestrowe nowości. Będą bąbelki, niespodzianki i odrobina magii."
   },
   "sign": {
     "pl": "Kiss Kiss",
@@ -39,7 +39,7 @@
     "pl": "W przedświątecznym pośpiechu zapraszamy Was na chwilę wytchnienia z KTF.\n\nChcemy podziękować Wam za ten rok, wyściskać się, poplotkować, wznieść toast, a przy okazji pokazać Wam nasze świąteczno-sylwestrowe nowości.\n\nJak to u nas bywa, śledzik przybierze nieco nieoczywistą formę. Będą bąbelki, niespodzianki i odrobina przedświątecznej magii.\n\nWpadnijcie na chwilę albo zostańcie na dłużej!\n\nDo zobaczenia 10 grudnia, od 14.00 do 20.30 na Wilczej!"
   },
   "letterSign": {
-    "pl": "Kiss Kiss,\nKiss the Frog"
+    "pl": "Kiss Kiss,"
   },
   "card": {
     "number": "XII",
