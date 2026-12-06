@@ -32,6 +32,10 @@ drop policy if exists "delete own rsvps" on public.rsvps;
 create policy "delete own rsvps" on public.rsvps for delete
   using (exists (select 1 from public.events e where e.id = event_id and e.owner_id = auth.uid()));
 -- no insert/update policy: guests go through the function below
+-- this project doesn't auto-grant new tables to the API roles: only the edge
+-- function (service_role) touches tables directly; guests/host use the functions below
+revoke all on public.events, public.rsvps from anon, authenticated;
+grant select, insert, update, delete on public.events, public.rsvps to service_role;
 
 create or replace function public.submit_rsvp(p_slug text, p_name text, p_answers jsonb)
 returns void language plpgsql security definer set search_path = public as $$
