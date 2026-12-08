@@ -15,9 +15,9 @@ import { createClient } from "jsr:@supabase/supabase-js@2";
 import { encodeBase64 } from "jsr:@std/encoding@1/base64";
 
 const FROM_ADDRESS = "zaproszenie@cotoaleksandra.com";
-const ALLOWED_ORIGINS = ["https://kissthefrog.cotoaleksandra.com", "http://localhost:8870", "http://localhost:8871"];
+const ALLOWED_ORIGINS = ["https://event.kissthefrog.com.pl", "https://kissthefrog.cotoaleksandra.com", "http://localhost:8870", "http://localhost:8871"];
 // only sites we host can be an event's site (event.json is fetched from there)
-const SITE_RE = /^https:\/\/kissthefrog\.cotoaleksandra\.com$/;
+const SITE_RE = /^https:\/\/(event\.kissthefrog\.com\.pl|kissthefrog\.cotoaleksandra\.com)$/;
 
 const cors = (origin: string | null) => ({
   "Access-Control-Allow-Origin": origin && ALLOWED_ORIGINS.includes(origin) ? origin : ALLOWED_ORIGINS[0],

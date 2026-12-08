@@ -18,7 +18,7 @@ window.INVITE = {
   },
 
   // ── content lives in event.json (the email function reads it too) ──
-  site: "https://kissthefrog.cotoaleksandra.com",
+  site: "https://event.kissthefrog.com.pl",
 
   // ── RSVP fields: the business version lets hosts add their own here ──
   rsvpFields: [

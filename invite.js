@@ -15,7 +15,7 @@
 
   const T = {
     pl: {
-      tapSeal: "( dotknij pieczęci )", tapCard: "( dotknij karty, by ją odwrócić )", toRsvp: "( odpowiedz ↓ )",
+      tapSeal: "( dotknij pieczęci )", tapCard: "( dotknij karty, by ją odwrócić )", toRsvp: "Odpowiedz ↓",
       date: "kiedy", time: "godzina", place: "gdzie", map: "mapa ↗",
       kindly: "prosimy o", send: "Wyślij odpowiedź", sending: "Wysyłanie…",
       required: "Uzupełnij: ", failed: "Nie udało się wysłać. Spróbuj jeszcze raz.",
@@ -26,7 +26,7 @@
       change: "zmień odpowiedź", badEmail: "Sprawdź adres email.", emailed: (e) => `Potwierdzenie wysłane na ${e}.`, photoSoon: "( zdjęcie wkrótce )", footer: "zaproszenie",
     },
     en: {
-      tapSeal: "( tap the seal )", tapCard: "( tap the card to turn it over )", toRsvp: "( reply ↓ )",
+      tapSeal: "( tap the seal )", tapCard: "( tap the card to turn it over )", toRsvp: "Reply ↓",
       date: "date", time: "time", place: "place", map: "map ↗",
       kindly: "kindly", send: "Send reply", sending: "Sending…",
       required: "Please fill in: ", failed: "Couldn't send. Please try again.",
@@ -57,14 +57,15 @@
     $("#b-date").textContent = `${d}.${m}.${y}`;
     $("#b-time").textContent = C.content.time;
     const timeRange = C.content.timeEnd ? `${C.content.time}–${C.content.timeEnd}` : C.content.time;
-    $("#b-script").textContent = L(C.content.scriptName);
+    { const s = L(C.content.scriptName) || ""; $("#b-script").setAttribute("aria-label", s);
+      $("#b-script").innerHTML = s === "KTF" ? 'K<span class="plus" aria-hidden="true"></span>F' : esc(s); }
     $("#b-heavy").textContent = L(C.content.heavyTitle);
     const map = C.content.mapUrl || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(C.content.place)}`;
     $("#b-list").innerHTML = `
       <li><span>${t("date")}</span><i>${esc(fmtDate())}</i></li>
       <li><span>${t("time")}</span><i>${esc(timeRange)}</i></li>
       <li><span>${t("place")}</span><i>${esc(C.content.place)}<br>${esc(L(C.content.address))} · <a href="${esc(map)}" target="_blank" rel="noopener">${t("map")}</a></i></li>`;
-    $("#b-note").textContent = L(C.content.note);
+    $("#b-note").innerHTML = String(L(C.content.note) || "").split(/\n\s*\n/).map((p) => `<p>${esc(p)}</p>`).join("");
     $("#b-sign").textContent = L(C.content.sign) || C.content.host;
     const letter = L(C.content.letter);
     $("#letter").hidden = !letter || phase !== "open";
@@ -109,11 +110,24 @@
     $("#hint").textContent = t("tapCard");
     $("#rsvp").hidden = false; $("#letter").hidden = !L(C.content.letter);
     $("#to-rsvp").hidden = false;
+    autoFlip();
     store.set(`opened:${C.eventSlug}`, "1");
   }
+  let touched = false; // the guest flipped it themself
   function flip() {
     if (phase !== "open") return;
+    touched = true;
     card.classList.toggle("flipped");
+  }
+  // show the text side once by itself, so nobody has to guess the card turns
+  function autoFlip() {
+    const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    setTimeout(() => { if (!touched && phase === "open") card.classList.add("flipped"); }, still ? 0 : 2000);
+  }
+  // the reply button sticks to the bottom on phones and steps aside once the form is on screen
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(([e]) => document.body.classList.toggle("rsvp-in-view", e.isIntersecting), { threshold: 0.05 })
+      .observe($("#rsvp"));
   }
   $("#seal").addEventListener("click", open);
   card.addEventListener("click", flip);
@@ -221,6 +235,7 @@
     if (capture === "back") card.classList.add("flipped");
     renderText();
     if (capture) $("#hint").textContent = "";
+    else if (params.get("open") === "1") autoFlip();
     loadPhoto();
     const prev = JSON.parse(store.get(SENT_KEY) || "null");
     if (prev && !capture) showThanks(prev);

@@ -248,3 +248,40 @@ body.opened .furn--bottom { position: static; }
 /* back frame matches the front pattern's double border: line, gap, line (1 stitch each) */
 .face.back { padding: 0; overflow: hidden; }
 .face.back .face-frame { --st: calc(var(--cw) / 43); border: var(--st) solid var(--ink); outline: var(--st) solid var(--ink); outline-offset: calc(var(--st) * -3); padding: calc(var(--st) * 6) calc(var(--st) * 5.5); }
+/* card-back text: Ola's three short paragraphs, spread down the card */
+.face.back .b-note { flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; margin-top: calc(var(--cw) * .02); }
+.face.back .b-note p { margin: 0; }
+.face.back .b-note p:last-child { font-weight: 600; }
+.face.back .b-note { justify-content: flex-start; gap: calc(var(--cw) * .032); margin-top: calc(var(--cw) * .045); }
+.face.back .ruled li { padding: calc(var(--cw) * .012) 0; }
+.face.back .b-title { margin-bottom: calc(var(--cw) * .03); }
+.face.back .c-top { display: none; }
+.face.back .b-title { margin-top: calc(var(--cw) * .045) !important; }
+/* KTF like the logo: the T is a plus; smaller, and everything sits a bit higher */
+.face.back .b-title { margin-top: calc(var(--cw) * .01) !important; }
+.face.back .b-title .logo { font-size: calc(var(--cw) * .075); }
+.plus { display: inline-block; position: relative; width: .66em; height: .7em; margin: 0 .05em; }
+.plus::before, .plus::after { content: ""; position: absolute; background: currentColor; }
+.plus::before { left: 0; right: 0; top: 50%; height: .17em; transform: translateY(-50%); }
+.plus::after { top: 0; bottom: 0; left: 50%; width: .17em; transform: translateX(-50%); }
+.face.back .b-note { margin-top: calc(var(--cw) * .035); }
+.face.back .face-frame { padding-top: calc(var(--st) * 5); padding-bottom: calc(var(--st) * 7.5); }
+/* plus matched to the K+F logo: full cap height, bars as thick as the K stem */
+.plus { width: .54em; height: .7em; margin: 0 .03em; }
+.plus::before { height: .165em; }
+.plus::after { width: .165em; }
+/* "Odpowiedz" as a real button; sticky at the bottom on phones, hidden once the form is in view */
+.to-rsvp {
+  display: inline-block; margin-top: 14px; padding: 13px 28px; border: 0; border-radius: 999px;
+  background: var(--ink); color: #fbf7ec; font-family: "Inter Tight", sans-serif; font-size: 15px; font-weight: 800;
+  text-transform: uppercase; letter-spacing: .02em; line-height: 1; min-height: 0;
+  box-shadow: 0 6px 18px rgba(38,52,110,.25); transition: opacity .3s, transform .3s;
+}
+.to-rsvp:hover { font-style: normal; background: var(--red); }
+.to-rsvp[hidden] { display: none; }
+@media (max-width: 699px) {
+  .to-rsvp { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 50; margin: 0; padding: 15px 34px; }
+  body.rsvp-in-view .to-rsvp { opacity: 0; transform: translate(-50%, 20px); pointer-events: none; }
+}
+/* pinned header gets the paper colour so scrolled text does not run under it */
+.furn--top { background: var(--paper) var(--grain); }

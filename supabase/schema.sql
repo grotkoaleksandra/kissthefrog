@@ -95,7 +95,7 @@ alter table public.events add column if not exists notify_to text;
 
 -- the one event. Only the sha256 of the private guest-list key lives here.
 insert into public.events (slug, owner_id, site, sender, event_date, notify, admin_key_hash)
-values ('ktf-sledzik-2026', null, 'https://kissthefrog.cotoaleksandra.com', 'Kiss the Frog', '2026-12-10', true,
+values ('ktf-sledzik-2026', null, 'https://event.kissthefrog.com.pl', 'Kiss the Frog', '2026-12-10', true,
         '86322da0f820c2216ac62d2cce1e9041c2f4dbb4b02483c1343b67b185411546')
 on conflict (slug) do update set site = excluded.site, sender = excluded.sender, event_date = excluded.event_date,
   notify = excluded.notify, admin_key_hash = excluded.admin_key_hash;
