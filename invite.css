@@ -285,3 +285,9 @@ body.opened .furn--bottom { position: static; }
 }
 /* pinned header gets the paper colour so scrolled text does not run under it */
 .furn--top { background: var(--paper) var(--grain); }
+
+/* credit in the bottom bar */
+.furn .made-by { color: inherit; text-decoration: none; }
+.furn .made-by:hover { text-decoration: underline; text-underline-offset: 3px; }
+.furn .made-by { white-space: nowrap; }
+@media (max-width: 520px) { .furn--bottom { grid-template-columns: 1fr auto; } .furn--bottom span:nth-child(2) { display: none; } }
